@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier 8 - Luxury Restoration Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h1>ATELIER 8</h1>
+            <p>Luxury Studio</p>
+        </div>
+        <nav class="nav-menu">
+            <a href="#" class="nav-item active" data-page="dashboard">
+                <span class="icon">📊</span> Dashboard
+            </a>
+            <a href="#" class="nav-item" data-page="analytics">
+                <span class="icon">📈</span> Analytics
+            </a>
+            <a href="#" class="nav-item" data-page="customers">
+                <span class="icon">👥</span> Customers
+            </a>
+            <a href="#" class="nav-item" data-page="services">
+                <span class="icon">🛠️</span> Services
+            </a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <header class="top-bar">
+            <h2>Atelier 8 Dashboard</h2>
+            <span class="status">Live</span>
+        </header>
+
+        <section id="dashboard" class="page active">
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <h3>Total Clients</h3>
+                    <div class="value">847</div>
+                    <p>↑ 12% this month</p>
+                </div>
+                <div class="kpi-card">
+                    <h3>Revenue (AED)</h3>
+                    <div class="value">485.2K</div>
+                    <p>↑ 18% YoY</p>
+                </div>
+                <div class="kpi-card">
+                    <h3>Avg Order Value</h3>
+                    <div class="value">2,150</div>
+                    <p>↑ 8% vs quarter</p>
+                </div>
+                <div class="kpi-card">
+                    <h3>Retention</h3>
+                    <div class="value">94%</div>
+                    <p>↑ 3% improvement</p>
+                </div>
+            </div>
+            <div class="chart-container">
+                <h3>Monthly Revenue</h3>
+                <canvas id="revenueChart"></canvas>
+            </div>
+        </section>
+
+        <section id="analytics" class="page">
+            <h2>Analytics Section</h2>
+            <p>Customer insights and performance metrics</p>
+        </section>
+
+        <section id="customers" class="page">
+            <h2>Customer Segments</h2>
+            <p>4 detailed customer personas</p>
+        </section>
+
+        <section id="services" class="page">
+            <h2>Services & Pricing</h2>
+            <p>Complete service catalog</p>
+        </section>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>

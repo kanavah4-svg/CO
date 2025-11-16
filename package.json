@@ -1,0 +1,11 @@
+{
+  "name": "atelier-8-dashboard",
+  "version": "1.0.0",
+  "description": "Luxury Restoration & Authentication Dashboard",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  },
+  "author": "Kanav Garg",
+  "license": "MIT"
+}

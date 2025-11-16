@@ -1,0 +1,18 @@
+🚀 QUICK START
+
+1. TEST LOCALLY
+   - Open index.html in your browser
+   - Click menu items to navigate
+
+2. RUN PYTHON
+   - python atelier8_dashboard.py
+
+3. DEPLOY TO GITHUB
+   - Create repo on github.com
+   - Upload all files
+   - Enable Pages in Settings
+   - Your dashboard is LIVE!
+
+URL Format: https://yourusername.github.io/atelier-8-dashboard
+
+That's it! You're done! 🎉
